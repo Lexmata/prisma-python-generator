@@ -1,0 +1,4 @@
+# Prisma 6 pins these two exactly; both pinned versions have open advisories
+overrides:
+  deepmerge-ts: ^9.0.0
+  effect: ^3.22.6
